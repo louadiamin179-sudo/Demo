@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إلى أميمة ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #09040a;
+      --rose: #ff3b7f;
+      --gold: #ffd180;
+      --paper: #f7ebd4;
+      --ink: #3b1824;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100dvh;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(255, 59, 127, 0.16), transparent 55%),
+        radial-gradient(circle at 50% 55%, rgba(255, 196, 107, 0.12), transparent 60%),
+        var(--bg);
+      color: var(--paper);
+      font-family: 'Amiri', serif;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      padding: 18px;
+      position: relative;
+    }
+
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -40px;
+      color: rgba(255, 77, 136, 0.35);
+      animation: floatUp linear infinite;
+      filter: drop-shadow(0 0 8px rgba(255, 59, 127, 0.45));
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(0.8) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.7; }
+      100% { transform: translateY(-115vh) scale(1.25) rotate(20deg); opacity: 0; }
+    }
+
+    .stage {
+      position: relative;
+      z-index: 1;
+      width: min(440px, 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .header-tag {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: 1.35rem;
+      color: var(--gold);
+      text-shadow: 0 0 16px rgba(255, 209, 128, 0.45);
+      letter-spacing: 0.5px;
+    }
+
+    .letter {
+      width: 100%;
+      background: linear-gradient(165deg, #fbf1dc, #edd7b0);
+      color: var(--ink);
+      border-radius: 18px;
+      padding: 22px 22px 26px;
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.65),
+        0 0 30px rgba(255, 59, 127, 0.2),
+        inset 0 0 0 1px rgba(130, 75, 45, 0.25);
+      position: relative;
+      transform: translateY(18px) scale(0.96);
+      opacity: 0;
+      transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      min-height: 235px;
+    }
+
+    .letter.show {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    .letter::before {
+      content: "✦";
+      position: absolute;
+      top: 10px;
+      left: 14px;
+      color: #b43b63;
+      font-size: 1.1rem;
+    }
+
+    .seal {
+      position: absolute;
+      bottom: -14px;
+      left: 22px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #ff6b9d, #9e1742);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 1.1rem;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+    }
+
+    .salutation {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: 1.55rem;
+      color: #9e1742;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .poem {
+      font-size: 1.25rem;
+      line-height: 1.95;
+      white-space: pre-line;
+      text-align: center;
+      min-height: 145px;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.15em;
+      background: #9e1742;
+      vertical-align: -0.15em;
+      margin-right: 3px;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .candle-wrap {
+      position: relative;
+      width: 140px;
+      height: 170px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      margin-top: 6px;
+    }
+
+    .glow {
+      position: absolute;
+      top: 6px;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 215, 130, 0.55), rgba(255, 59, 127, 0.14) 55%, transparent 72%);
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(0.95); opacity: 0.8; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+
+    .flame {
+      width: 22px;
+      height: 44px;
+      background: radial-gradient(ellipse at 50% 80%, #fff 15%, #ffd166 50%, #ff5a36 85%, transparent 100%);
+      border-radius: 50% 50% 25% 25% / 65% 65% 35% 35%;
+      transform-origin: bottom center;
+      animation: flicker 0.35s infinite alternate;
+      box-shadow: 0 0 24px #ffae42, 0 0 48px rgba(255, 59, 127, 0.65);
+      z-index: 2;
+      margin-bottom: -2px;
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .flame.out {
+      opacity: 0;
+      transform: scale(0.2);
+    }
+
+    @keyframes flicker {
+      0% { transform: rotate(-3deg) scaleX(0.96); }
+      100% { transform: rotate(3deg) scaleY(1.06); }
+    }
+
+    .wax {
+      width: 68px;
+      height: 98px;
+      border-radius: 12px 12px 16px 16px;
+      background: linear-gradient(90deg, #c99b52, #fff0c2 38%, #d6a65a 75%, #8c5e24);
+      position: relative;
+      box-shadow: inset 0 -12px 18px rgba(90, 45, 10, 0.35);
+    }
+
+    .plate {
+      width: 118px;
+      height: 14px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #5e3d16, #f2cf85, #5e3d16);
+      margin-top: -2px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    button {
+      background: rgba(255, 59, 127, 0.18);
+      color: var(--paper);
+      border: 1px solid rgba(255, 165, 198, 0.45);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-family: 'Amiri', serif;
+      font-size: 1rem;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    button:hover { background: rgba(255, 59, 127, 0.32); transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <main class="stage">
+    <div class="header-tag">✨ شعلة غرام لأميمة ✨</div>
+
+    <section class="letter" id="letter">
+      <div class="salutation">يا أميمة...</div>
+      <div class="poem" id="poem"></div>
+      <div class="seal">❤</div>
+    </section>
+
+    <div class="candle-wrap">
+      <div class="glow"></div>
+      <div class="flame" id="flame"></div>
+      <div class="wax"></div>
+      <div class="plate"></div>
+    </div>
+
+    <div class="actions">
+      <button id="replayBtn" type="button">إعادة الرسالة</button>
+      <button id="blowBtn" type="button">أطفئ الشمعة</button>
+    </div>
+  </main>
+
+  <script>
+    const lines = [
+      "في عينيـكِ يا أميمـةُ يَشرقُ فجري",
+      "وبهمسِكِ يَخضـرُّ في القلـبِ عمـري",
+      "لو أطفأَ الليـلُ النجـومَ جميعَهـا",
+      "يبقى هواكِ منارةً تهدي سَفـري"
+    ];
+
+    const heartsBox = document.getElementById("hearts");
+    for (let i = 0; i < 22; i++) {
+      const h = document.createElement("span");
+      h.className = "heart";
+      h.textContent = i % 3 === 0 ? "✦" : "❤";
+      h.style.left = Math.random() * 100 + "%";
+      h.style.fontSize = (12 + Math.random() * 18) + "px";
+      h.style.animationDuration = (7 + Math.random() * 8) + "s";
+      h.style.animationDelay = (-Math.random() * 10) + "s";
+      heartsBox.appendChild(h);
+    }
+
+    const letterEl = document.getElementById("letter");
+    const poemEl = document.getElementById("poem");
+    const flameEl = document.getElementById("flame");
+    let timerId = null;
+
+    function startAnimation() {
+      clearTimeout(timerId);
+      flameEl.classList.remove("out");
+      letterEl.classList.remove("show");
+      poemEl.innerHTML = '<span class="cursor"></span>';
+
+      setTimeout(() => letterEl.classList.add("show"), 250);
+
+      const fullText = lines.join("\n");
+      let idx = 0;
+
+      function typeNext() {
+        poemEl.innerHTML = fullText.slice(0, idx) + '<span class="cursor"></span>';
+        if (idx < fullText.length) {
+          idx++;
+          timerId = setTimeout(typeNext, 65);
+        } else {
+          poemEl.innerHTML = fullText;
+        }
+      }
+
+      timerId = setTimeout(typeNext, 900);
+    }
+
+    document.getElementById("replayBtn").addEventListener("click", startAnimation);
+    document.getElementById("blowBtn").addEventListener("click", () => {
+      flameEl.classList.toggle("out");
+    });
+
+    startAnimation();
+  </script>
+</body>
+</html>
